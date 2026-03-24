@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <meta name="description" content="A stunning exploration of public APIs featuring dogs, jokes, dummy users, and JSON data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Phosphor Icons for premium SVG icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+    </div>
+
+    <header class="app-header">
+        <h1>Public API <span>Playground</span></h1>
+        <p>Explore random dogs, jokes, user profiles, and test data in one elegant dashboard.</p>
+    </header>
+
+    <main class="dashboard responsive-grid">
+        <!-- Dog API Card -->
+        <section class="glass-card api-section" id="dog-section">
+            <div class="card-header">
+                <i class="ph ph-dog"></i>
+                <h2>Dog Finder</h2>
+            </div>
+            <div class="card-body">
+                <div class="content-display dog-display" id="dog-display">
+                    <!-- Dynamic Content -->
+                    <div class="placeholder"><i class="ph ph-image"></i><p>Click the button to fetch a dog!</p></div>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="btn btn-primary" id="btn-get-dog">
+                    <i class="ph ph-paw-print"></i> Get Dog
+                </button>
+            </div>
+        </section>
+
+        <!-- Joke API Card -->
+        <section class="glass-card api-section" id="joke-section">
+            <div class="card-header">
+                <i class="ph ph-smiley-wink"></i>
+                <h2>Joke Generator</h2>
+            </div>
+            <div class="card-body">
+                <div class="content-display joke-display" id="joke-display">
+                    <!-- Dynamic Content -->
+                     <div class="placeholder"><i class="ph ph-mask-happy"></i><p>Ready for a laugh?</p></div>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="btn btn-primary" id="btn-get-joke">
+                    <i class="ph ph-sparkle"></i> Get Joke
+                </button>
+            </div>
+        </section>
+
+        <!-- Random User API Card -->
+        <section class="glass-card api-section" id="user-section">
+            <div class="card-header">
+                <i class="ph ph-user-circle"></i>
+                <h2>Random User</h2>
+            </div>
+            <div class="card-body">
+                <div class="content-display user-display" id="user-display">
+                    <!-- Dynamic Content -->
+                     <div class="placeholder"><i class="ph ph-identification-badge"></i><p>Generate a fake identity</p></div>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="btn btn-primary" id="btn-get-user">
+                    <i class="ph ph-user-plus"></i> Get User
+                </button>
+            </div>
+        </section>
+
+        <!-- JSONPlaceholder API Card -->
+        <section class="glass-card api-section" id="json-section">
+            <div class="card-header">
+                <i class="ph ph-database"></i>
+                <h2>Data Explorer</h2>
+            </div>
+            <div class="card-body">
+                <div class="controls-row">
+                    <select id="json-resource-select" class="custom-select">
+                        <option value="posts">Posts</option>
+                        <option value="comments">Comments</option>
+                        <option value="albums">Albums</option>
+                        <option value="photos">Photos</option>
+                    </select>
+                </div>
+                <div class="content-display json-display" id="json-display">
+                    <!-- Dynamic Content -->
+                     <div class="placeholder"><i class="ph ph-code"></i><p>Fetch sample JSON data</p></div>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="btn btn-primary" id="btn-get-json">
+                    <i class="ph ph-download-simple"></i> Fetch Data
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Built with Vanilla HTML, CSS, & JS. Powered by Google Antigravity.</p>
+    </footer>
+
+    <!-- Toaster for notifications -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
